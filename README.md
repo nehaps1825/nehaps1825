@@ -87,7 +87,7 @@ I believe in learning by building, experimenting with new technologies, and cons
 
 I'm always interested in connecting with developers, learning new technologies, and collaborating on exciting projects.
 
-- 💼 LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/)
+- 💼 LinkedIn: (https://www.linkedin.com/nehaps1825)
 - 🐙 GitHub: [@neh aps1825](https://github.com/neh aps1825)
 
 ---
