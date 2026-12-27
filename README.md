@@ -1,19 +1,39 @@
-![Banner](./banner.png)
+<img src="https://raw.githubusercontent.com/nehaps1825/nehaps1825/main/banner.jpg" width="100%" />
 
 <p align="center">
-  <a href="www.linkedin.com/in/neha-p-s-374803297"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your-nehaps11cs701@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://your-resume-link.com"><img src="https://img.shields.io/badge/RESUME-111111?style=for-the-badge&logo=googledocs&logoColor=white" /></a>
 </p>
 
-> Hey there! I'm **Neha** 👋
+<!-- Upgraded Main Header Font -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&pause=1000&color=F0F6FC&vCenter=true&width=520&height=45&lines=Hey+there!+I'm+Neha+%F0%9F%91%8B;Full+Stack+%26+.NET+Developer" alt="Hey there! I'm Neha" />
+</p>
 
-**Computer Science Student | ASP.NET Core | Python | Full Stack Developer**
+<table>
+  <tr>
+    <td width="68%" valign="top">
+      <code>Engineer • Software Developer • Interntional</code>
+      <br><br>
+      I am a B.Tech Computer Science Engineering student passionate about designing scalable backend systems, clean full-stack web applications, and practical AI/ML solutions that solve real-world problems.
+      <br><br>
+      My core stack spans <b>C#, ASP.NET Core, SQL Server, Python, Java, and modern web technologies (HTML5, CSS3, JavaScript)</b>. I enjoy working across the full development lifecycle—from architecting RESTful APIs and relational databases to training models and shipping responsive user interfaces.
+      <br><br>
+      Currently focused on deepening my expertise in <b>enterprise .NET architecture, data structures & algorithms, and intelligent automation</b>—always excited to collaborate, compete in hackathons, and build impactful software.
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/nehaps1825/nehaps1825/main/saturn.jpg" width="220" alt="Saturn" />
+    </td>
+  </tr>
+</table>
 
-I'm a B.Tech CSE student in Chennai passionate about building scalable backend systems, full-stack web apps, and practical AI/ML solutions.
+<!-- Upgraded Tech Stack Header Font (single heading, no duplicate) -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=1&pause=999999&color=F0F6FC&vCenter=true&width=220&height=35&lines=Tech+Stack" alt="Tech Stack" />
+</p>
 
-Currently working with **C#, .NET, SQL Server, Python, Java, and modern web technologies**—always excited to learn, collaborate, and build impactful projects.
-
-### Tech Stack
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,html,css,js,git,github,vscode&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,html,css,js,mysql,postgres,visualstudio,vscode,postman,git,github,azure,docker&perline=16&theme=dark" width="100%" />
 </p>
