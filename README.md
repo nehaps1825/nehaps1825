@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td width="68%" valign="top">
-      <code>Engineer • Software Developer • Interntional</code>
+      <code>Engineer • Software Developer • International</code>
       <br><br>
       I am a B.Tech Computer Science Engineering student passionate about designing scalable backend systems, clean full-stack web applications, and practical AI/ML solutions that solve real-world problems.
       <br><br>
@@ -29,7 +29,7 @@
   </tr>
 </table>
 
-<!-- Upgraded Tech Stack Header Font (single heading, no duplicate) -->
+<!-- Upgraded Tech Stack Header Font -->
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=1&pause=999999&color=F0F6FC&vCenter=true&width=220&height=35&lines=Tech+Stack" alt="Tech Stack" />
 </p>
@@ -37,3 +37,24 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,html,css,js,mysql,postgres,visualstudio,vscode,postman,git,github,azure,docker&perline=16&theme=dark" width="100%" />
 </p>
+
+<!-- GitHub Stats -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=1&pause=999999&color=F0F6FC&vCenter=true&width=220&height=35&lines=GitHub+Stats" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=nehaps1825&theme=tokyonight&hide_border=true&background=0D1117" height="165" alt="GitHub Streak" />
+</p>
+
+<!-- GitHub Trophies -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=1&pause=999999&color=F0F6FC&vCenter=true&width=220&height=35&lines=Trophies" alt="Trophies" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/nehaps1825/github-profile-trophy">
+    <img src="https://github-profile-trophy-one-xi.vercel.app/?username=nehaps1825&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+  </a>
+</p>
+
