@@ -3,7 +3,7 @@
 <p align="center">
   <a href="www.linkedin.com/in/neha-p-s-374803297"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:your-nehaps11cs701@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://particle-portfolio-psi.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://your-resume-link.com"><img src="https://img.shields.io/badge/RESUME-111111?style=for-the-badge&logo=googledocs&logoColor=white" /></a>
 </p>
 
